@@ -1,3 +1,5 @@
-Welcome to the 387-Final wiki!
+## Welcome to the 387-Final wiki!
 
-This project is a laser pointer robot
+# Description
+My final project is a laser pointer robot using the JJRobots laser pointer kit.  This project uses this kit, an Arduino, a joystick and jumperwires.
+
